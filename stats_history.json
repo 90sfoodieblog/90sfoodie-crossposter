@@ -2089,5 +2089,46 @@
     "tumblr_followers": 2,
     "tumblr_posts": 302,
     "tumblr_likes": 0
+  },
+  {
+    "date": "2026-12-03",
+    "bsky_followers": 9,
+    "bsky_follows": 1,
+    "bsky_posts": 351,
+    "bsky_top_posts": [
+      {
+        "text": "\ud83d\udcfc 90s snack fact: Charleston Chews taste best frozen and sma",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      },
+      {
+        "text": "\ud83d\udd59 Snack o'clock (morning edition)\n\nTwizzlers: Strawberry twi",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      },
+      {
+        "text": "Throwback to this one: Pepsi Blue The Electric Blue Berry\n\nh",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      },
+      {
+        "text": "\ud83d\udd59 Snack o'clock (evening edition)\n\nStarburst: Unwrap the pin",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      },
+      {
+        "text": "Christmas season! Re-sharing: The Reeses Crunchy Cookie Cup ",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      }
+    ],
+    "tumblr_followers": 2,
+    "tumblr_posts": 304,
+    "tumblr_likes": 0
   }
 ]

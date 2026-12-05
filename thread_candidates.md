@@ -1,3 +1,3 @@
-# Thread candidates — 2026-12-03
+# Thread candidates — 2026-12-05
 
 No matching threads found today.

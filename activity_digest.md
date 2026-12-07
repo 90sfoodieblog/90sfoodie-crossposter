@@ -1,21 +1,21 @@
-# Bot activity digest — week 2026-W49
+# Bot activity digest — week 2026-W50
 
 ## Workflow runs (last 100)
-- **90s Foodie cross-poster**: 21 runs, 20 ok, 1 failed
+- **90s Foodie cross-poster**: 18 runs, 15 ok, 3 failed
 - **Activity digest**: 2 runs, 1 ok, 0 failed
-- **Debate bot**: 2 runs, 2 ok, 0 failed
-- **Format-rotation bot**: 11 runs, 6 ok, 5 failed
+- **Debate bot**: 2 runs, 1 ok, 1 failed
+- **Format-rotation bot**: 11 runs, 5 ok, 6 failed
 - **Idea bank**: 1 runs, 1 ok, 0 failed
 - **Milestone bot**: 7 runs, 7 ok, 0 failed
 - **Seasonal bot**: 7 runs, 7 ok, 0 failed
-- **Second-wave bot**: 7 runs, 6 ok, 1 failed
+- **Second-wave bot**: 7 runs, 7 ok, 0 failed
 - **Snack o'clock bot**: 13 runs, 13 ok, 0 failed
-- **Snack-news watcher**: 7 runs, 7 ok, 0 failed
+- **Snack-news watcher**: 8 runs, 8 ok, 0 failed
 - **Stats collector**: 7 runs, 7 ok, 0 failed
-- **Story-thread bot**: 1 runs, 1 ok, 0 failed
-- **Teaser bot**: 2 runs, 2 ok, 0 failed
-- **Thread scout**: 7 runs, 7 ok, 0 failed
-- **Throwback bot**: 3 runs, 2 ok, 1 failed
+- **Story-thread bot**: 2 runs, 2 ok, 0 failed
+- **Teaser bot**: 3 runs, 3 ok, 0 failed
+- **Thread scout**: 7 runs, 5 ok, 2 failed
+- **Throwback bot**: 3 runs, 3 ok, 0 failed
 - **Weekend roundup bot**: 2 runs, 2 ok, 0 failed
 
 ## Latest stats

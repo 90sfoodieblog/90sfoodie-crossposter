@@ -2294,5 +2294,46 @@
     "tumblr_followers": 2,
     "tumblr_posts": 317,
     "tumblr_likes": 0
+  },
+  {
+    "date": "2026-12-09",
+    "bsky_followers": 9,
+    "bsky_follows": 1,
+    "bsky_posts": 366,
+    "bsky_top_posts": [
+      {
+        "text": "\ud83d\udd59 Snack o'clock (evening edition)\n\nScooby-Doo Gummies: The o",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      },
+      {
+        "text": "\ud83d\udd59 Snack o'clock (evening edition)\n\nShark Bites: The white sh",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      },
+      {
+        "text": "\ud83d\udd59 Snack o'clock (afternoon edition)\n\nFruit by the Foot: Thre",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      },
+      {
+        "text": "\ud83d\udd59 Snack o'clock (evening edition)\n\nFruit Roll-Ups: Peel it, ",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      },
+      {
+        "text": "\ud83d\udcac Ecto Cooler: top-tier drink or overhyped green sugar water",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      }
+    ],
+    "tumblr_followers": 2,
+    "tumblr_posts": 318,
+    "tumblr_likes": 0
   }
 ]

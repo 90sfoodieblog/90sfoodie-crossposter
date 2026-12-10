@@ -2335,5 +2335,46 @@
     "tumblr_followers": 2,
     "tumblr_posts": 318,
     "tumblr_likes": 0
+  },
+  {
+    "date": "2026-12-10",
+    "bsky_followers": 9,
+    "bsky_follows": 1,
+    "bsky_posts": 368,
+    "bsky_top_posts": [
+      {
+        "text": "\ud83d\udcfc 90s snack fact: Skittles' original lime flavor was replace",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      },
+      {
+        "text": "\ud83d\udd59 Snack o'clock (evening edition)\n\nBetty Crocker Fruit Snack",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      },
+      {
+        "text": "\ud83d\udd59 Snack o'clock (evening edition)\n\nScooby-Doo Gummies: The o",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      },
+      {
+        "text": "\ud83d\udd59 Snack o'clock (evening edition)\n\nShark Bites: The white sh",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      },
+      {
+        "text": "\ud83d\udd59 Snack o'clock (afternoon edition)\n\nFruit by the Foot: Thre",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      }
+    ],
+    "tumblr_followers": 2,
+    "tumblr_posts": 320,
+    "tumblr_likes": 0
   }
 ]

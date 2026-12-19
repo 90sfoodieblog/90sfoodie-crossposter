@@ -2704,5 +2704,46 @@
     "tumblr_followers": 2,
     "tumblr_posts": 343,
     "tumblr_likes": 0
+  },
+  {
+    "date": "2026-12-19",
+    "bsky_followers": 8,
+    "bsky_follows": 1,
+    "bsky_posts": 397,
+    "bsky_top_posts": [
+      {
+        "text": "\ud83d\udd59 Snack o'clock (evening edition)\n\nGolden Grahams: S'mores c",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      },
+      {
+        "text": "\ud83d\udcfc 90s snack fact: Fruit Roll-Ups launched in 1983 and owned ",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      },
+      {
+        "text": "\ud83d\udd59 Snack o'clock (evening edition)\n\nCookie Crisp: Cookies for",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      },
+      {
+        "text": "\ud83d\udcac What 90s snack deserves a comeback the most?\n\n\ud83d\udcd6 https://90",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      },
+      {
+        "text": "\ud83d\udd59 Snack o'clock (afternoon edition)\n\nReese's Puffs: Candy fo",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      }
+    ],
+    "tumblr_followers": 2,
+    "tumblr_posts": 347,
+    "tumblr_likes": 0
   }
 ]

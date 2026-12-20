@@ -2745,5 +2745,46 @@
     "tumblr_followers": 2,
     "tumblr_posts": 347,
     "tumblr_likes": 0
+  },
+  {
+    "date": "2026-12-20",
+    "bsky_followers": 9,
+    "bsky_follows": 1,
+    "bsky_posts": 404,
+    "bsky_top_posts": [
+      {
+        "text": "\ud83d\udd59 Snack o'clock (evening edition)\n\nOreo O's: Cookies and mil",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      },
+      {
+        "text": "\ud83d\udd01 From the archives: Big Macs And Big Air Michael Jordan\n\nht",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      },
+      {
+        "text": "\ud83d\udd59 Snack o'clock (afternoon edition)\n\nWaffle Crisp: Tasted li",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      },
+      {
+        "text": "\ud83d\udcfc 90s snack fact: Fruit by the Foot debuted in 1991 as a 3-f",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      },
+      {
+        "text": "\ud83d\udd59 Snack o'clock (afternoon edition)\n\nS'mores Crunch: Gone to",
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      }
+    ],
+    "tumblr_followers": 2,
+    "tumblr_posts": 352,
+    "tumblr_likes": 0
   }
 ]
